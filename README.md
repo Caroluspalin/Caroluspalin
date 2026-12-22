@@ -1,82 +1,57 @@
-<div align="center">
+# Hi, I'm Carolus Palin
 
-# Carolus Palin
+IT student at Haaga-Helia in Helsinki. I build backends and small LLM applications, and I care about how to check that they work: tests, evals, and clear limits on what the model may decide.
 
-Full-stack developer and IT student at Haaga-Helia, Helsinki.
+**Looking for a software development or AI internship, starting January 2027.**
 
-Side project: [palinweb.fi](https://palinweb.fi) – website templates and demo sites for small local businesses.
+[LinkedIn](https://www.linkedin.com/in/caroluspalin) · [caroluspalin@icloud.com](mailto:caroluspalin@icloud.com) · [palinweb.fi](https://palinweb.fi)
 
+## Try them live
 
-Looking for a software development internship starting January 2027.
+- **[SQL Treeni](https://caroluspalin.github.io/sql-playground/)**: 30 SQL exercises that run entirely in the browser
+- **[Golftracker](https://golftracker-8j9l.onrender.com)**: log in with `demo` / `demo1234`. It runs on a free server, so the first load can take a minute or two.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caroluspalin)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:caroluspalin@icloud.com)
-[![palinweb.fi](https://img.shields.io/badge/palinweb.fi-1F3FD1?style=flat&logo=googlechrome&logoColor=white)](https://palinweb.fi)
+## Projects
 
+<table>
+<tr>
+<td width="230" valign="top">
+<a href="https://github.com/Caroluspalin/caddie"><img src="https://raw.githubusercontent.com/Caroluspalin/caddie/main/docs/demo.gif" width="215" alt="Caddie: a golf shot is described in Finnish and the app recommends a club"></a>
+</td>
+<td valign="top">
 
-</div>
+### [Caddie](https://github.com/Caroluspalin/caddie)
 
-### Projects
+A golf caddie for the phone. You describe the shot in your own words, and it picks a club and explains why.
 
-- **[Lead-Generator](https://github.com/Caroluspalin/Lead-Generator)** – lead generation tool for web freelancers. Finds local businesses, scores them and generates demo sites. React, FastAPI, Supabase, Cloudflare.
-- **[Enterprise-RAG-Framework](https://github.com/Caroluspalin/Enterprise-RAG-Framework)** – chatbot for internal PDFs with source citations. FastAPI, LangChain, ChromaDB, Next.js.
-- **[grocery-agent](https://github.com/Caroluspalin/grocery-agent)** – AI agent that builds grocery lists for a diet and budget. Python, SQLite.
-- **[GolfTracker](https://github.com/Caroluspalin/GolfTracker)** – golf round tracker. Java, Spring Boot, PostgreSQL.
+The language model only reads the sentence and words the explanation. The club and the distances are calculated in plain Python, and code checks the model's text before it is shown. The README lists what those checks still miss.
 
-More in my [repositories](https://github.com/Caroluspalin?tab=repositories).
+`Python` `FastAPI` `OpenAI API` `SQLite` · 268 tests
 
-### Tech
+### [grocery-agent](https://github.com/Caroluspalin/grocery-agent)
 
-**Languages**
+An AI agent that builds a grocery list for a diet and a budget. The agent loop is custom, with no framework, and prices and sums come from tools, not from the model.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+Measured with 25 eval cases: gpt-4.1-mini passes 76 % on average. A newer model scored 79 %, which is within run-to-run variation, and used three times as many input tokens.
 
-**Frontend**
+`Python` `OpenAI API` `SQLite` · 126 tests
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/MUI-007FFF?style=flat&logo=mui&logoColor=white)
+</td>
+</tr>
+</table>
 
-**Backend & Data**
+| Project | What it is | Built with |
+|---|---|---|
+| **[Golftracker](https://github.com/Caroluspalin/GolfTracker)** | Golf round tracker with accounts and roles. The server checks that you can only edit your own rounds. | Java, Spring Boot, PostgreSQL, Docker |
+| **[Lead-Generator](https://github.com/Caroluspalin/Lead-Generator)** | Finds local businesses with a missing or broken website, scores them and generates a demo site for each. My largest project. | React, TypeScript, FastAPI, Supabase, Cloudflare |
+| **[sql-playground](https://github.com/Caroluspalin/sql-playground)** | The SQL exercises above. SQLite runs in the browser, so there is no backend. | React, TypeScript, WebAssembly |
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
+## How I work
 
-**AI**
+I build with AI coding tools, mainly Claude Code. I set the goal and the limits, and use tests and evals to decide whether a change goes in. Caddie's [prompt log](https://github.com/Caroluspalin/caddie/blob/main/PROMPTLOG.md) (in Finnish) shows the prompts and what went wrong.
 
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux (Ubuntu)](https://img.shields.io/badge/Linux_(Ubuntu)-E95420?style=flat&logo=ubuntu&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caroluspalin/Caroluspalin/output/github-snake-dark.svg?v=2" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Caroluspalin/Caroluspalin/output/github-snake.svg?v=2" />
-</picture>
+**Languages:** Python, TypeScript, Java, SQL  
+**Backend and data:** FastAPI, Spring Boot, PostgreSQL, SQLite, Supabase  
+**Frontend:** React, Next.js, Tailwind  
+**LLM:** OpenAI API, tool calling, structured output, evals, RAG with LangChain and ChromaDB  
+**Delivery:** GitHub Actions, Docker, Cloudflare
